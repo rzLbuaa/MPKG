@@ -1,0 +1,28 @@
+response_backbone: institution_hosted_14b_instruction_tuned_model
+max_generation_tokens: 512
+embedding_space:
+  dimension: 768
+  modalities: [text, image, code, video_transcript, audio_transcript]
+chunking:
+  text_tokens: [180, 260]
+  overlap_tokens: 40
+  code_unit: function_or_25_to_80_loc_block
+  slide_unit: page
+  video_unit_seconds: [30, 45]
+ann_retrieval:
+  index: FAISS_HNSW
+  M: 32
+  efSearch: 128
+  K0: 12
+anchor_selection:
+  Ka: 5
+  cross_modal_alignment_threshold: 0.60
+graph_expansion:
+  hop_radius: 2
+  max_connector_paths: 4
+evidence_budget:
+  max_evidence_units: 8
+leakage_control:
+  split: chronological_and_assignment_family_aware
+  near_duplicate_cosine_threshold: 0.92
+  learner_features: events_before_query_timestamp_only

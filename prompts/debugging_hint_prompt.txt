@@ -1,0 +1,22 @@
+Task: Produce a debugging-oriented hint chain.
+
+Inputs:
+- Problem statement: {problem_statement}
+- Learner code excerpt: {code_excerpt}
+- Compiler/runtime feedback: {trace}
+- Learner-state summary: {learner_state_summary}
+- Evidence subgraph: {evidence_subgraph}
+
+Rules:
+1. Do not output a complete corrected solution unless task policy permits solution release.
+2. Return the observed symptom first.
+3. Link the symptom to the likely conceptual cause.
+4. Provide the smallest useful corrective hint.
+5. Use evidence unit identifiers when making course-specific claims.
+6. Keep the response usable for iterative revision.
+
+Output format:
+- Symptom
+- Likely conceptual cause
+- Minimal hint
+- Evidence-linked explanation

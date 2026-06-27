@@ -1,0 +1,10 @@
+indicator,hedges_g,ci_low,ci_high,direction
+final_grade,0.45,0.04,0.86,positive_favors_experimental
+graph_node_visits,1.24,0.78,1.70,positive_favors_experimental
+multimodal_resource_clicks,1.17,0.71,1.62,positive_favors_experimental
+ai_assistant_calls,1.85,1.33,2.37,positive_favors_experimental
+effective_online_study_time,0.87,0.43,1.30,positive_favors_experimental
+knowledge_structure_clarity,0.76,0.33,1.18,positive_favors_experimental
+perceived_difficulty_abstract_concepts,-0.63,-1.04,-0.21,negative_indicates_lower_difficulty
+personalized_learning_support,0.74,0.31,1.16,positive_favors_experimental
+learning_interest_participation,0.63,0.21,1.04,positive_favors_experimental

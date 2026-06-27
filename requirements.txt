@@ -1,0 +1,2 @@
+# Standard-library scripts only.
+# Python >= 3.10 is recommended.

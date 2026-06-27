@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "node_types": [
+    "Concept",
+    "Resource",
+    "PrivateDocument",
+    "LearnerState",
+    "Task",
+    "ErrorPattern"
+  ],
+  "edge_types": [
+    {
+      "type": "prerequisite-of",
+      "source": "Concept",
+      "target": "Concept",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "explains",
+      "source": "Resource",
+      "target": "Concept",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "demonstrates",
+      "source": "Resource",
+      "target": "Concept",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "grounded-in",
+      "source": "Concept",
+      "target": "PrivateDocument",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "depends-on",
+      "source": "Task",
+      "target": "Concept",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "exhibits",
+      "source": "LearnerState",
+      "target": "ErrorPattern",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "error-related-to",
+      "source": "ErrorPattern",
+      "target": "Concept",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "repair-suggests",
+      "source": "ErrorPattern",
+      "target": "Resource",
+      "weight_range": [0.0, 1.0]
+    },
+    {
+      "type": "aligned-with",
+      "source": "Resource",
+      "target": "Resource",
+      "weight_range": [0.0, 1.0]
+    }
+  ],
+  "retrieval_score": {
+    "semantic_relevance": "Sim(q,z)",
+    "graph_topology": "Topo(z,G)",
+    "learner_state_fit": "Learn(z,s_u)",
+    "private_grounding": "Ground(z)",
+    "default_weights": {
+      "alpha": 0.35,
+      "beta": 0.25,
+      "gamma": 0.25,
+      "eta": 0.15
+    }
+  },
+  "budget": {
+    "semantic_pre_retrieval_k0": 12,
+    "anchor_count_ka": 5,
+    "hop_radius_h": 2,
+    "max_evidence_units": 8,
+    "max_connector_paths": 4,
+    "max_generation_tokens": 512
+  }
+}

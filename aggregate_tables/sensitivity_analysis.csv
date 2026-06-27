@@ -1,0 +1,5 @@
+perturbation_group,tested_settings,recall_at_10_range,cpf_range,pedagogical_fit_range
+reranking_weights,"each weight +/-0.1 with simplex renormalization",0.818-0.828,0.76-0.79,4.31-4.40
+alignment_threshold_tau_align,"{0.55,0.60,0.65}",0.819-0.827,0.75-0.79,4.30-4.38
+anchor_count_Ka,"{3,5,7}",0.821-0.826,0.77-0.79,4.33-4.39
+hop_budget_h,"{1,2,3}",0.816-0.826,0.74-0.79,4.29-4.39

@@ -1,0 +1,9 @@
+term_id,label,unit,level,description
+C001,loop control,control flow,concept,Loop initialization condition update and termination.
+C002,array indexing,arrays,concept,Index range and element access in array operations.
+C003,boundary condition,testing,diagnostic,Input or loop boundary that changes expected behavior.
+C004,string traversal,strings,concept,Character-by-character scan over a string buffer.
+C005,function decomposition,functions,skill,Breaking a program into callable subroutines.
+C006,recursion base case,recursion,concept,Stopping condition for recursive calls.
+C007,runtime trace,debugging,evidence,Execution sequence used for fault localization.
+C008,off-by-one error,debugging,error,Boundary error caused by one-step index or loop mismatch.

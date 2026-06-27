@@ -1,0 +1,37 @@
+edge_types:
+  prerequisite-of:
+    source: Concept
+    target: Concept
+    description: "Source concept is a prerequisite for target concept."
+  explains:
+    source: Resource
+    target: Concept
+    description: "Resource explains a concept."
+  demonstrates:
+    source: Resource
+    target: Concept
+    description: "Resource demonstrates a concept through example, image, or video."
+  grounded-in:
+    source: Concept
+    target: PrivateDocument
+    description: "Concept is grounded in official private course material."
+  depends-on:
+    source: Task
+    target: Concept
+    description: "Task requires a concept."
+  exhibits:
+    source: LearnerState
+    target: ErrorPattern
+    description: "Learner state exhibits a recurring error pattern."
+  error-related-to:
+    source: ErrorPattern
+    target: Concept
+    description: "Error pattern is associated with a course concept."
+  repair-suggests:
+    source: ErrorPattern
+    target: Resource
+    description: "Resource provides repair-oriented evidence for the error pattern."
+  aligned-with:
+    source: Resource
+    target: Resource
+    description: "Cross-modal evidence units are aligned around the same or adjacent concept."

@@ -1,0 +1,2 @@
+{"case_id":"D001","learner_hash":"learner_001","task_family":"array_processing","error_type":"boundary_condition","trace":"failed test when n=1 and when i reaches n","target_concepts":["C002","C003","C008"],"expected_hint_evidence":["E002","E003","E008"]}
+{"case_id":"D002","learner_hash":"learner_002","task_family":"recursion","error_type":"runtime","trace":"recursive call repeats without reaching stopping condition","target_concepts":["C006"],"expected_hint_evidence":["E006"]}

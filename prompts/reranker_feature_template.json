@@ -1,0 +1,18 @@
+{
+  "candidate_id": "E001",
+  "query_id": "Q001",
+  "features": {
+    "semantic_relevance": 0.0,
+    "graph_topology_support": 0.0,
+    "learner_state_fit": 0.0,
+    "private_domain_grounding": 0.0,
+    "pedagogical_role_match": 0.0,
+    "redundancy_penalty": 0.0
+  },
+  "default_weights": {
+    "semantic_relevance": 0.35,
+    "graph_topology_support": 0.25,
+    "learner_state_fit": 0.25,
+    "private_domain_grounding": 0.15
+  }
+}

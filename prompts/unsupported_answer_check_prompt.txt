@@ -1,0 +1,27 @@
+Task: Check whether each response claim is supported by the selected evidence.
+
+Inputs:
+- Candidate response: {candidate_response}
+- Evidence units: {evidence_units}
+- Connector paths: {connector_paths}
+
+Procedure:
+1. Split the response into atomic claims.
+2. For each claim, assign one status:
+   - supported
+   - unsupported
+   - partially supported
+3. For unsupported claims, select one action:
+   - remove
+   - replace with insufficient-evidence statement
+   - convert to consult-instructor-material statement
+
+Output format:
+[
+  {
+    "claim": "...",
+    "status": "supported|unsupported|partially supported",
+    "support": ["EVIDENCE_ID"],
+    "action": "retain|remove|replace|consult_instructor_material"
+  }
+]
