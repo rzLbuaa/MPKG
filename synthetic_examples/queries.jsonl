@@ -1,3 +1,0 @@
-{"query_id":"Q001","learner_hash":"learner_001","query":"Why does my array loop fail on the last element?","target_concepts":["C002","C003","C008"],"relevant_evidence_ids":["E002","E003","E008"]}
-{"query_id":"Q002","learner_hash":"learner_002","query":"How do I stop recursive calls from running forever?","target_concepts":["C006"],"relevant_evidence_ids":["E006"]}
-{"query_id":"Q003","learner_hash":"learner_003","query":"How should I scan a string one character at a time?","target_concepts":["C004"],"relevant_evidence_ids":["E004"]}

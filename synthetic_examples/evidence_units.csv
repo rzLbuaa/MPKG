@@ -1,9 +1,0 @@
-evidence_id,node_type,label,modality,source_type,concept_id,private_grounding,content
-E001,Resource,Loop condition worked example,text,slide,C001,0,"A loop should update its control variable and terminate when the condition becomes false."
-E002,Resource,Array index boundary example,code,lab_note,C002,1,"Valid array indexes range from 0 to length-1; loop bounds should respect this range."
-E003,Resource,Boundary testing checklist,text,teacher_note,C003,1,"Check empty input, one-element input, last valid index, and first invalid index."
-E004,Resource,String traversal demo,video_transcript,lecture_video,C004,0,"Scan characters until the null terminator or specified length boundary is reached."
-E005,Resource,Function decomposition slide,image,slide,C005,0,"Separate input parsing, computation, and output formatting into small functions."
-E006,Resource,Recursion base case explanation,text,teacher_note,C006,1,"A recursive function must include a base case that prevents infinite recursive calls."
-E007,Resource,Runtime trace interpretation,text,lab_note,C007,1,"Trace variable values at each iteration to locate the first state that violates the expected invariant."
-E008,Resource,Off-by-one repair hint,text,debug_template,C008,1,"Compare loop condition with the largest valid index and inspect whether <= should be <."

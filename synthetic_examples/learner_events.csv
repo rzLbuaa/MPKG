@@ -1,7 +1,0 @@
-event_id,learner_hash,week,event_type,concept_id,error_type,value
-L001,learner_001,4,query,C002,boundary_condition,1
-L002,learner_001,4,debug_failure,C008,boundary_condition,1
-L003,learner_001,5,resource_click,C003,,1
-L004,learner_002,5,query,C006,runtime,1
-L005,learner_002,5,debug_failure,C006,runtime,1
-L006,learner_003,6,query,C004,logic,1
