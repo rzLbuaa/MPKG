@@ -1,5 +1,0 @@
-task,sample_size,precision,recall,f1
-entity_extraction,420,0.923,0.887,0.905
-relation_inference,280,0.876,0.841,0.858
-cross_modal_alignment,180,0.901,0.864,0.882
-prerequisite_relation_inference,160,0.851,0.809,0.829
