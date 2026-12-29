@@ -1,0 +1,64 @@
+[protocol]
+seed = 41
+runs = 5
+split_sizes = [748, 250, 250]
+qa_size = 120
+debug_size = 236
+duplicate_threshold = 0.92
+heldout_tasks = []
+
+[build]
+dimension = 768
+batch_size = 32
+alignment_threshold = 0.60
+entity_threshold = 0.50
+relation_threshold = 0.50
+prerequisite_threshold = 0.60
+affinity_mix = 0.50
+rule_bonus = 0.10
+time_weight = 0.10
+time_decay = 30.0
+
+[retrieval]
+backend = "faiss"
+M = 32
+ef_search = 128
+k0 = 12
+anchors = 5
+hops = 2
+alignment = 0.60
+weights = [0.35, 0.25, 0.25, 0.15]
+budget = 8
+connectors = 4
+rho = 0.10
+recent_errors = 20
+induction = true
+bkt = {learn = 0.10, guess = 0.20, slip = 0.10}
+
+[model]
+model = "course-14b"
+encoders = {text = "text", code = "code"}
+context = 16384
+max_tokens = 512
+temperature = 0.0
+top_p = 1.0
+json_mode = false
+batch_size = 32
+timeout = 120
+checker_excerpt = 36
+prefix = ""
+suffix = "\nResponse:\n"
+
+[debug]
+judge = "docker"
+image = "python:3.11-slim"
+repair = "recorded"
+check_original = true
+timeout = 60
+
+[tuning]
+enabled = true
+
+[evaluation]
+raters = 3
+plots = true
