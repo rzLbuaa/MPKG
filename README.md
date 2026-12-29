@@ -4,7 +4,7 @@ Experiment code for **MPKG-EDU: A private-domain knowledge-graph architecture fo
 
 The retriever ranks authorized course evidence for a learner. The generator reads a complementary subset of that ranking and a separate set of typed paths. A second model call checks each claim before release. The benchmark separates changes to ranking, evidence selection, path visibility and claim suppression.
 
-This repository contains Python source, experiment settings, documentation and tests. Course content, embeddings, trained weights, submissions, ratings, credentials and experiment outputs stay outside the repository.
+This repository contains Python source, experiment settings, documentation and tests. 
 
 ## Installation
 
